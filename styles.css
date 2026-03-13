@@ -1,0 +1,32 @@
+:root {
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(120deg, #0f172a, #1d4ed8);
+}
+
+.container {
+  width: min(760px, 92vw);
+  background: rgba(255, 255, 255, 0.95);
+  color: #0f172a;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.card {
+  margin-top: 1.2rem;
+  background: #eff6ff;
+  border-left: 4px solid #2563eb;
+  padding: 1rem 1.2rem;
+  border-radius: 8px;
+}
