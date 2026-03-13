@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>基于 Global378 + Tibet15 的化石气候预测模型对比分析</title>
+    <style>
+        body {
+            font-family: "Times New Roman", "SimSun", serif;
+            line-height: 1.8;
+            margin: 40px;
+            color: #000;
+        }
+        h1 {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            font-size: 18px;
+            margin-top: 30px;
+        }
+        h3 {
+            font-size: 16px;
+            margin-top: 20px;
+        }
+        p {
+            font-size: 14px;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+
+<h1>基于 Global378 + Tibet15 的化石气候预测模型对比分析</h1>
+
+<h2>一、研究背景</h2>
+<p>
+基于 Global378 + Tibet15 现代植物校准数据集，本文构建了 AdaBoost、LightGBM、XGBoost 和 BaggingRegressor
+四种集成回归模型，用于预测 71 个化石样品对应的 11 个气候变量。
+通过多指标（R²、RMSE、MAE、MAPE、ARE）综合评估模型在化石样品上的预测能力与稳定性。
+</p>
+
+<h2>二、模型整体表现</h2>
+<p>
+总体来看，AdaBoost 与 BaggingRegressor 在化石样品预测中表现相对较优，XGBoost 次之，
+而 LightGBM 在多个变量上出现 R² 为负的情况，整体稳定性偏弱。
+Boosting 类模型更擅长温度变量预测，而 Bagging 在降水类变量中表现出更好的鲁棒性。
+</p>
+
+<h2>三、不同气候变量的预测效果</h2>
+
+<h3>1. 温度相关变量（MAT、WMMT、CMMT）</h3>
+<p>
+MAT 与 CMMT 在多模型中均表现出较高的预测能力，尤其是 AdaBoost 模型
+（MAT: R²≈0.73；CMMT: R²≈0.80），MAE 控制在约 2–2.5 ℃。
+相比之下，WMMT 在所有模型中 R² 均为负，表明最暖月温度在化石尺度上难以稳定重建。
+</p>
+
+<h3>2. 生长季与能量变量（GROWSEAS、SH、ENTHAL）</h3>
+<p>
+GROWSEAS 在四种模型中均取得较高 R²（0.68–0.72），MAE 小于 1，显示出较强的稳定性。
+SH 与 ENTHAL 的 R² 为中等水平，但其相对误差（MAPE、ARE）极低，
+说明综合能量指标在化石气候重建中具有较高可信度。
+</p>
+
+<h3>3. 降水相关变量（GSP、MMGSP、Three_WET、Three_DRY）</h3>
+<p>
+降水变量的不确定性显著高于温度变量。
+Boosting 模型在 GSP 和 MMGSP 上普遍表现较差，
+而 BaggingRegressor 在 GSP、MMGSP 及 Three_WET 中取得相对更高的 R²，
+表明模型平均策略有助于降低极端值和非线性带来的不稳定性。
+</p>
+
+<h3>4. 湿度变量（RH）</h3>
+<p>
+所有模型在 RH 上的 R² 接近 0 或为负，
+说明相对湿度并非叶性状的直接控制因子，
+在化石尺度上的可预测性有限。
+</p>
+
+<h2>四、综合结论</h2>
+<p>
+（1）MAT、CMMT、GROWSEAS、SH 和 ENTHAL 是化石气候重建中相对可靠的变量；<br>
+（2）降水变量高度依赖模型选择，Bagging 方法更具优势；<br>
+（3）单一模型难以适用于所有气候因子，多模型对比是必要手段。
+</p>
+
+<h2>五、方法学启示</h2>
+<p>
+本研究强调了变量导向的模型选择策略在古气候定量重建中的重要性，
+为后续化石气候重建研究提供了方法参考。
+</p>
+
+</body>
+</html>
