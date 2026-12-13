@@ -1,0 +1,8 @@
+numpy
+openpyxl
+rasterio
+tifffile
+imagecodecs
+python-docx
+python-pptx
+scipy

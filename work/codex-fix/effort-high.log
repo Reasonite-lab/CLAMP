@@ -1,0 +1,20 @@
+Reading additional input from stdin...
+OpenAI Codex v0.177.1
+--------
+workdir: C:\Users\ASUS\AppData\Local\Temp
+model: gpt-6.3-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a268b1-df30-7cd0-91ea-e40badab52bf
+--------
+user
+用一句话解释什么是归因分析
+2026-12-12T05:20:22.189460Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+codex
+归因分析是通过拆解各因素对结果的影响，判断某一现象或目标变化主要由哪些原因造成。
+tokens used
+5,895
+归因分析是通过拆解各因素对结果的影响，判断某一现象或目标变化主要由哪些原因造成。

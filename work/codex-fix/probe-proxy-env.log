@@ -1,0 +1,16 @@
+Reading additional input from stdin...
+OpenAI Codex v0.177.1
+--------
+workdir: C:\Users\ASUS\AppData\Local\Temp
+model: gpt-6.2-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: xhigh
+reasoning summaries: none
+session id: 01a2680a-43d3-7303-ba80-c9f0eb1b6a0f
+--------
+user
+只回复两个字：正常
+2026-12-12T02:17:14.084690Z  WARN codex_mcp_startup: MCP server unavailable server_name="canmv-k230" reason="startup still pending; omitted from this turn"
+ERROR: Reconnecting... 1/5

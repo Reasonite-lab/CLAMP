@@ -1,0 +1,23 @@
+Reading additional input from stdin...
+OpenAI Codex v0.177.1
+--------
+workdir: C:\Users\ASUS\AppData\Local\Temp
+model: gpt-6.3-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: low
+reasoning summaries: none
+session id: 01a268ad-487f-7420-9220-55c124366dcb
+--------
+user
+用一句话解释什么是归因分析
+ERROR: Reconnecting... 1/5
+2026-12-12T05:15:53.741266Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"Failed to create unified exec process: orchestrator_helper_exit_nonzero: setup helper exited with status Some(1)\")" }
+2026-12-12T05:15:53.741264Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"Failed to create unified exec process: orchestrator_helper_exit_nonzero: setup helper exited with status Some(1)\")" }
+2026-12-12T05:15:53.741266Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"Failed to create unified exec process: orchestrator_helper_exit_nonzero: setup helper exited with status Some(1)\")" }
+2026-12-12T05:16:05.654995Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"Failed to create unified exec process: orchestrator_helper_exit_nonzero: setup helper exited with status Some(1)\")" }
+2026-12-12T05:16:05.654995Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"Failed to create unified exec process: orchestrator_helper_exit_nonzero: setup helper exited with status Some(1)\")" }
+2026-12-12T05:16:05.655069Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"Failed to create unified exec process: orchestrator_helper_exit_nonzero: setup helper exited with status Some(1)\")" }
+2026-12-12T05:16:14.561816Z ERROR codex_core::tools::router: error=collab spawn failed: no thread with id: 01a268ad-94ca-7233-be3d-b97c04e357ef
+2026-12-12T05:16:23.514771Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"Failed to create unified exec process: orchestrator_helper_exit_nonzero: setup helper exited with status Some(1)\")" }
