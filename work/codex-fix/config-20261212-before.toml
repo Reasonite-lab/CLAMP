@@ -1,0 +1,104 @@
+# Codex 配置文件
+# 2026-11-27 重建：原 config.toml 被清零损坏（6208 字节全为 0），
+# 以下设置根据最近会话记录（2026-11-26）还原。
+# 损坏的原文件已备份为 config.toml.corrupted-20261127.bak
+
+# 2026-12-11：gpt-6.2-sol 长期返回 "Selected model is at capacity"，
+# 每轮流式静默约 300s 触发 "Reconnecting..."，已实测 gpt-6.2-astra 正常。
+model = "gpt-6.2-sol"
+model_reasoning_effort = "max"
+model_reasoning_summary = "none"
+approval_policy = "never"
+sandbox_mode = "danger-full-access"
+
+notify = [ "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\\app\\resources\\cua_node\\bin\\node_modules\\@oai\\sky\\bin\\windows\\codex-computer-use.exe", "turn-ended" ]
+
+[marketplaces.openai-primary-runtime]
+source_type = "local"
+source = '\\?\C:\Users\ASUS\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime'
+
+[marketplaces.openai-bundled]
+source_type = "local"
+source = '\\?\C:\Users\ASUS\.codex\.tmp\bundled-marketplaces\openai-bundled'
+
+[plugins."documents@openai-primary-runtime"]
+enabled = true
+
+[plugins."pdf@openai-primary-runtime"]
+enabled = true
+
+[plugins."spreadsheets@openai-primary-runtime"]
+enabled = true
+
+[plugins."presentations@openai-primary-runtime"]
+enabled = true
+
+[plugins."template-creator@openai-primary-runtime"]
+enabled = true
+
+[plugins."browser@openai-bundled"]
+enabled = true
+
+[plugins."unified-computer-use@openai-bundled"]
+enabled = true
+
+[plugins."computer-use@openai-bundled"]
+enabled = true
+
+[plugins."visualize@openai-bundled"]
+enabled = true
+
+[plugins."codex-app-tools@openai-bundled"]
+enabled = true
+
+[desktop]
+migratedFollowUpQueueToSteer = true
+agent-usage-reset-enabled = true
+avatar-overlay-pet-visible = true
+selected-avatar-id = "codex"
+conversationDetailMode = "STEPS_COMMANDS"
+
+[windows]
+sandbox = "elevated"
+
+[mcp_servers.node_repl]
+args = []
+command = 'C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_repl.exe'
+env_vars = ["BROWSER_USE_ACCESS_EXECUTOR_ID", "BROWSER_USE_ACCESS_PIPE_PATH", "BROWSER_USE_ACCESS_VERIFYING_IDENTITY", "CODEX_WINDOWS_REGISTERED_CORE"]
+startup_timeout_sec = 120
+
+[mcp_servers.node_repl.env]
+NODE_REPL_NATIVE_PIPE_CONNECT_TIMEOUT_MS = "1000"
+NODE_REPL_NODE_MODULE_DIRS = 'C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_modules'
+NODE_REPL_NODE_PATH = 'C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node.exe'
+NODE_REPL_TRUSTED_CODE_PATHS = 'C:\Users\ASUS\.codex;C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_modules'
+CODEX_HOME = 'C:\Users\ASUS\.codex'
+BROWSER_USE_AVAILABLE_BACKENDS = "chrome,iab,mcpapps"
+BROWSER_USE_TINYSKY_ENABLED = "1"
+NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = ""
+NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = ""
+BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
+BROWSER_USE_CODEX_APP_VERSION = "26.1209.22210"
+NODE_REPL_TRUSTED_SERVICES = '{"browser":"C:/Users/ASUS/.codex/plugins/cache/openai-bundled/browser/26.1209.22210/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
+SKY_CUA_NATIVE_PIPE = "1"
+SKY_CUA_NATIVE_PIPE_DIRECTORY = '\\.\pipe\codex-computer-use-79be113e-647d-44d6-9a79-35745696d8ea'
+CODEX_CLI_PATH = 'C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\resources\codex.exe'
+NODE_REPL_UNTRUSTED_ENV_ALLOWLIST = "CODEX_WINDOWS_REGISTERED_CORE"
+NODE_REPL_LAZY_TRUSTED_WORKER = "0"
+SKY_ENABLE_AUDIO = "1"
+NODE_REPL_ENABLE_AUDIO = "1"
+SKY_AUDIO_MODEL_ALLOWLIST = '["gpt-6.3-astra"]'
+NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE = ""
+
+[mcp_servers.canmv-k230]
+url = "http://127.0.0.1:58083/mcp"
+http_headers = { Authorization = "Bearer 468c43f0ee695b590eb87eb8c82162b5011ae528c3bd6b81e2ec66c8bb589570", CANMV_MCP_MANAGED = "canmv-vscode", CANMV_MCP_AUTH_56B94917FCC7A8F4 = "canmv-vscode" }
+
+[projects.'C:\Users\ASUS\Documents\ChatGPT\clamp']
+trust_level = "trusted"
+
+[projects.'C:\Users\ASUS\Documents\Codex\2026-12-03']
+trust_level = "trusted"
+
+[projects.'D:\综述']
+trust_level = "trusted"

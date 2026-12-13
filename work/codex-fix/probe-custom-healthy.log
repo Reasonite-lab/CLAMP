@@ -1,0 +1,20 @@
+Reading additional input from stdin...
+OpenAI Codex v0.174.0-alpha.17
+--------
+workdir: C:\Users\ASUS\AppData\Local\Temp
+model: gpt-6.2-astra
+provider: custom
+approval: never
+sandbox: read-only
+reasoning effort: low
+reasoning summaries: none
+session id: 01a26110-68cb-7b90-a9f2-135de1b439a4
+--------
+user
+Reply with exactly: PROBE_OK
+2026-12-10T17:46:37.502559Z  WARN codex_mcp_startup: MCP server unavailable server_name="canmv-k230" reason="HTTP response error"
+codex
+PROBE_OK
+tokens used
+5,444
+PROBE_OK

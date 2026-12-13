@@ -1,0 +1,19 @@
+Reading additional input from stdin...
+OpenAI Codex v0.177.1
+--------
+workdir: C:\Users\ASUS\AppData\Local\Temp
+model: gpt-6.2-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: xhigh
+reasoning summaries: none
+session id: 01a2680c-93f4-73e0-aa06-36661cad234c
+--------
+user
+只回复两个字：正常
+codex
+正常
+tokens used
+143
+正常

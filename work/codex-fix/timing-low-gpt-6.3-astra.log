@@ -1,0 +1,19 @@
+Reading additional input from stdin...
+OpenAI Codex v0.177.1
+--------
+workdir: C:\Users\ASUS\AppData\Local\Temp
+model: gpt-6.3-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: low
+reasoning summaries: none
+session id: 01a268b7-e588-7962-92ae-d2c0f9b6e6bf
+--------
+user
+用一句话解释什么是归因分析
+codex
+归因分析是通过拆解各因素对某一结果的贡献，找出影响结果的关键原因。
+tokens used
+5,815
+归因分析是通过拆解各因素对某一结果的贡献，找出影响结果的关键原因。

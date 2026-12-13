@@ -1,0 +1,476 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "1796925026s since unix epoch",
+  "overallStatus": "warning",
+  "codexVersion": "0.174.0-alpha.17",
+  "checks": {
+    "app_server.status": {
+      "id": "app_server.status",
+      "category": "app-server",
+      "status": "ok",
+      "summary": "background server is not running",
+      "details": {
+        "control socket": "C:\\Users\\ASUS\\.codex\\app-server-control\\app-server-control.sock",
+        "daemon state dir": "C:\\Users\\ASUS\\.codex\\app-server-daemon",
+        "dedicated pid file": "C:\\Users\\ASUS\\.codex\\app-server-daemon\\daemon.pid (missing)",
+        "dedicated update-loop pid file": "C:\\Users\\ASUS\\.codex\\app-server-daemon\\daemon-updater.pid (missing)",
+        "mode": "ephemeral",
+        "pid file": "C:\\Users\\ASUS\\.codex\\app-server-daemon\\app-server.pid (missing)",
+        "settings": "C:\\Users\\ASUS\\.codex\\app-server-daemon\\settings.json (missing)",
+        "status": "not running",
+        "update-loop pid file": "C:\\Users\\ASUS\\.codex\\app-server-daemon\\app-server-updater.pid (missing)"
+      },
+      "remediation": null,
+      "durationMs": 0
+    },
+    "auth.credentials": {
+      "id": "auth.credentials",
+      "category": "auth",
+      "status": "ok",
+      "summary": "auth is configured",
+      "details": {
+        "auth file": "C:\\Users\\ASUS\\.codex\\auth.json",
+        "auth storage mode": "File",
+        "stored API key": "false",
+        "stored ChatGPT tokens": "true",
+        "stored agent identity": "false",
+        "stored auth mode": "chatgpt"
+      },
+      "remediation": null,
+      "durationMs": 0
+    },
+    "config.load": {
+      "id": "config.load",
+      "category": "config",
+      "status": "ok",
+      "summary": "config loaded",
+      "details": {
+        "CODEX_HOME": "C:\\Users\\ASUS\\.codex",
+        "active thread overrides": "not inspected",
+        "config.toml": "C:\\Users\\ASUS\\.codex\\config.toml",
+        "config.toml parse": "ok",
+        "configuration load ms": "11",
+        "configuration scope": "invocation config, including cloud-managed policy",
+        "configured TUI mode": "fullscreen",
+        "cwd": "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1201.5006.0_x64__2p2nqsd0c76g0\\app\\resources",
+        "enabled feature flags": "<redacted>",
+        "feature flag overrides": "none",
+        "feature flags enabled": "80",
+        "log dir": "C:\\Users\\ASUS\\.codex\\log",
+        "mcp servers": "2",
+        "model": "gpt-6.2-astra",
+        "model provider": "openai",
+        "sqlite home": "C:\\Users\\ASUS\\.codex"
+      },
+      "remediation": null,
+      "durationMs": 0
+    },
+    "desktop.app.version": {
+      "id": "desktop.app.version",
+      "category": "desktop",
+      "status": "ok",
+      "summary": "the desktop application is installed",
+      "details": {
+        "log directory": "$HOME\\AppData\\Local\\Codex/Logs",
+        "running": "false",
+        "version": "26.1201.5006.0"
+      },
+      "remediation": null,
+      "durationMs": 0
+    },
+    "desktop.app_server.handshake": {
+      "id": "desktop.app_server.handshake",
+      "category": "desktop",
+      "status": "ok",
+      "summary": "the desktop application is not running",
+      "details": {},
+      "remediation": null,
+      "durationMs": 0
+    },
+    "desktop.security.enforcement": {
+      "id": "desktop.security.enforcement",
+      "category": "desktop",
+      "status": "ok",
+      "summary": "no locally visible recent Codex security enforcement was found",
+      "details": {},
+      "remediation": null,
+      "durationMs": 0
+    },
+    "git.environment": {
+      "id": "git.environment",
+      "category": "git",
+      "status": "ok",
+      "summary": "git executable found; execution not verified",
+      "details": {
+        "PATH git #1": "C:\\Program Files\\Git\\cmd\\git.exe",
+        "PATH git entries": "1",
+        "git execution": "not inspected (PATH helpers are not executed)",
+        "repo detected": "false",
+        "selected git": "C:\\Program Files\\Git\\cmd\\git.exe"
+      },
+      "remediation": null,
+      "durationMs": 51
+    },
+    "git.worktree.dev_drive": {
+      "id": "git.worktree.dev_drive",
+      "category": "git",
+      "status": "ok",
+      "summary": "no Git worktree is active",
+      "details": {},
+      "remediation": null,
+      "durationMs": 0
+    },
+    "installation": {
+      "id": "installation",
+      "category": "install",
+      "status": "ok",
+      "summary": "installation looks consistent",
+      "details": {
+        "PATH codex #1": "C:\\Users\\ASUS\\AppData\\Roaming\\npm\\codex.cmd",
+        "PATH codex #2": "codex.EXE",
+        "PATH codex entries": "2",
+        "current executable": "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1201.5006.0_x64__2p2nqsd0c76g0\\app\\resources\\codex.exe",
+        "install context": "other",
+        "managed by Vite+": "false",
+        "managed by bun": "false",
+        "managed by npm": "false",
+        "managed by pnpm": "false",
+        "managed package root": "not set"
+      },
+      "remediation": null,
+      "durationMs": 29
+    },
+    "mcp.config": {
+      "id": "mcp.config",
+      "category": "mcp",
+      "status": "warning",
+      "summary": "MCP configuration has optional issues",
+      "details": {
+        "configured servers": "2",
+        "disabled servers": "0",
+        "node_repl": [
+          "env var BROWSER_USE_ACCESS_EXECUTOR_ID is not set",
+          "env var BROWSER_USE_ACCESS_PIPE_PATH is not set",
+          "env var BROWSER_USE_ACCESS_VERIFYING_IDENTITY is not set",
+          "env var CODEX_WINDOWS_REGISTERED_CORE is not set"
+        ],
+        "stdio servers": "1",
+        "streamable_http servers": "1"
+      },
+      "remediation": "Set the missing MCP env vars. Alternatively, disable the affected server.",
+      "durationMs": 67
+    },
+    "network.env": {
+      "id": "network.env",
+      "category": "network",
+      "status": "ok",
+      "summary": "network-related environment looks readable",
+      "details": {
+        "managed proxy": "not configured",
+        "proxy env vars": "none",
+        "respect system proxy": "disabled"
+      },
+      "remediation": null,
+      "durationMs": 0
+    },
+    "network.provider_reachability": {
+      "id": "network.provider_reachability",
+      "category": "reachability",
+      "status": "ok",
+      "summary": "active provider endpoints are reachable over HTTP",
+      "details": {
+        "ChatGPT inference URL": "https://chatgpt.com/backend-api/<redacted> reachable (HTTP 405)",
+        "desktop assets CDN": "https://persistent.oaistatic.com/codex-app-prod/<redacted> reachable (HTTP 200)",
+        "reachability mode": "ChatGPT auth"
+      },
+      "remediation": null,
+      "durationMs": 538
+    },
+    "network.websocket_reachability": {
+      "id": "network.websocket_reachability",
+      "category": "websocket",
+      "status": "ok",
+      "summary": "Responses WebSocket handshake succeeded",
+      "details": {
+        "DNS": "1 IPv4, 0 IPv6, first IPv4",
+        "auth mode": "chatgpt",
+        "connect timeout": "15000 ms",
+        "endpoint": "wss://chatgpt.com/backend-api/<redacted>",
+        "handshake result": "HTTP 101 Switching Protocols",
+        "model provider": "openai",
+        "provider name": "OpenAI",
+        "proxy env vars": "none",
+        "reasoning header": "false",
+        "server model present": "false",
+        "supports websockets": "true",
+        "wire API": "responses"
+      },
+      "remediation": null,
+      "durationMs": 996
+    },
+    "runtime.provenance": {
+      "id": "runtime.provenance",
+      "category": "runtime",
+      "status": "ok",
+      "summary": "running local build on windows-x86_64",
+      "details": {
+        "commit": "unknown",
+        "current executable": "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1201.5006.0_x64__2p2nqsd0c76g0\\app\\resources\\codex.exe",
+        "install method": "other",
+        "platform": "windows-x86_64",
+        "version": "0.174.0-alpha.17"
+      },
+      "remediation": null,
+      "durationMs": 0
+    },
+    "runtime.search": {
+      "id": "runtime.search",
+      "category": "search",
+      "status": "ok",
+      "summary": "search command found (system); execution not verified",
+      "details": {
+        "search command": "rg.exe",
+        "search command path": "rg.exe",
+        "search command readiness": "found; execution not verified",
+        "search provider": "system"
+      },
+      "remediation": null,
+      "durationMs": 3
+    },
+    "sandbox.filesystem_paths": {
+      "id": "sandbox.filesystem_paths",
+      "category": "sandbox",
+      "status": "ok",
+      "summary": "no explicit filesystem paths to probe",
+      "details": {},
+      "remediation": null,
+      "durationMs": 0
+    },
+    "sandbox.helpers": {
+      "id": "sandbox.helpers",
+      "category": "sandbox",
+      "status": "ok",
+      "summary": "sandbox configuration is readable",
+      "details": {
+        "approval policy": "Never",
+        "codex-linux-sandbox helper": "none",
+        "denied-read glob rules": "0",
+        "denied-read restrictions": "false",
+        "denied-read rules": "0",
+        "filesystem sandbox": "unrestricted",
+        "glob scan max depth": "unbounded",
+        "managed filesystem source": "none",
+        "network sandbox": "enabled",
+        "sandbox backend": "elevated",
+        "sandbox provisioning": "complete"
+      },
+      "remediation": null,
+      "durationMs": 4
+    },
+    "security.endpoint": {
+      "id": "security.endpoint",
+      "category": "security",
+      "status": "ok",
+      "summary": "no supported endpoint protection detected",
+      "details": {
+        "endpoint products": "none detected"
+      },
+      "remediation": null,
+      "durationMs": 263
+    },
+    "state.paths": {
+      "id": "state.paths",
+      "category": "state",
+      "status": "ok",
+      "summary": "state paths and databases are inspectable",
+      "details": {
+        "CODEX_HOME": "C:\\Users\\ASUS\\.codex (dir)",
+        "active rollout files": "93 files, 662131344 total bytes, 7119691 average bytes",
+        "archived rollout files": "0 files, 0 total bytes, 0 average bytes",
+        "goals DB": "C:\\Users\\ASUS\\.codex\\goals_1.sqlite (file)",
+        "goals DB integrity": "ok",
+        "log DB": "C:\\Users\\ASUS\\.codex\\logs_2.sqlite (file)",
+        "log DB integrity": "ok",
+        "log dir": "C:\\Users\\ASUS\\.codex\\log (missing)",
+        "memories DB": "C:\\Users\\ASUS\\.codex\\memories_1.sqlite (file)",
+        "memories DB integrity": "ok",
+        "memories v2 DB": "C:\\Users\\ASUS\\.codex\\memories_v2_1.sqlite (file)",
+        "memories v2 DB integrity": "ok",
+        "queue DB": "C:\\Users\\ASUS\\.codex\\queue_1.sqlite (file)",
+        "queue DB integrity": "ok",
+        "sqlite home": "C:\\Users\\ASUS\\.codex (dir)",
+        "state DB": "C:\\Users\\ASUS\\.codex\\state_5.sqlite (file)",
+        "state DB integrity": "ok",
+        "thread history DB": "C:\\Users\\ASUS\\.codex\\thread_history_1.sqlite (file)",
+        "thread history DB integrity": "ok"
+      },
+      "remediation": null,
+      "durationMs": 745
+    },
+    "state.rollout_db_parity": {
+      "id": "state.rollout_db_parity",
+      "category": "threads",
+      "status": "warning",
+      "summary": "rollout files and state DB thread inventory differ",
+      "details": {
+        "default model provider": "openai",
+        "rollout DB active files": "93",
+        "rollout DB active rows": "93",
+        "rollout DB archive mismatches": "0",
+        "rollout DB archived files": "0",
+        "rollout DB archived rows": "0",
+        "rollout DB duplicate DB paths": "0",
+        "rollout DB duplicate rollout thread ids": "0",
+        "rollout DB malformed file names": "0",
+        "rollout DB missing active rows": "19",
+        "rollout DB missing active sample": [
+          "C:\\Users\\ASUS\\.codex\\sessions\\2026\\11\\17\\rollout-2026-11-17T15-09-26-01a1e856-c0a9-7873-97d9-27e2e7c1c563.jsonl.zst",
+          "C:\\Users\\ASUS\\.codex\\sessions\\2026\\11\\16\\rollout-2026-11-16T14-35-27-01a1e311-5918-74e1-9444-ae63a06b6342.jsonl.zst",
+          "C:\\Users\\ASUS\\.codex\\sessions\\2026\\10\\21\\rollout-2026-10-21T17-12-50-01a15dbc-1a15-7ed2-9a65-8842434efb5c.jsonl.zst",
+          "C:\\Users\\ASUS\\.codex\\sessions\\2026\\10\\18\\rollout-2026-10-18T11-30-18-01a14d0f-6a5f-7663-b2d5-25d7c4c716a2.jsonl.zst",
+          "C:\\Users\\ASUS\\.codex\\sessions\\2026\\10\\12\\rollout-2026-10-12T12-40-06-01a12e69-2999-7e32-b46e-c96a547ed382.jsonl.zst"
+        ],
+        "rollout DB missing archived rows": "0",
+        "rollout DB model providers": "openai=91, custom=2",
+        "rollout DB rows": "93",
+        "rollout DB scan cap reached": "false",
+        "rollout DB scan errors": "0",
+        "rollout DB sources": "subagent:other=38, vscode=32, subagent:thread_spawn=15, exec=8",
+        "rollout DB stale row sample": [
+          "\\\\?\\C:\\Users\\ASUS\\.codex\\sessions\\2026\\07\\14\\rollout-2026-07-14T19-10-46-019f6052-7dda-76a3-8bfc-b1294c53a6c9.jsonl",
+          "\\\\?\\C:\\Users\\ASUS\\.codex\\sessions\\2026\\07\\14\\rollout-2026-07-14T19-16-05-019f6057-592f-7ff3-85fa-a59bcd2b3c3c.jsonl",
+          "\\\\?\\C:\\Users\\ASUS\\.codex\\sessions\\2026\\07\\18\\rollout-2026-07-18T14-13-44-019f73db-e8aa-7bd2-a8b7-0593f645e468.jsonl",
+          "\\\\?\\C:\\Users\\ASUS\\.codex\\sessions\\2026\\07\\31\\rollout-2026-07-31T12-53-31-019fb685-355e-7e82-bfa8-f740dd355160.jsonl",
+          "\\\\?\\C:\\Users\\ASUS\\.codex\\sessions\\2026\\08\\03\\rollout-2026-08-03T00-36-37-019fc355-a4f0-7842-9dfe-ab5bdcbf246c.jsonl"
+        ],
+        "rollout DB stale rows": "19"
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "cause": "rollout files are missing from the state DB",
+          "measured": "19 active, 0 archived",
+          "expected": "every rollout file has a matching threads row",
+          "remedy": null,
+          "fields": []
+        },
+        {
+          "severity": "warning",
+          "cause": "state DB rows point at missing or unusable rollout files",
+          "measured": "19 stale rows",
+          "expected": "every state DB rollout path is a file on disk",
+          "remedy": null,
+          "fields": []
+        }
+      ],
+      "remediation": null,
+      "durationMs": 178
+    },
+    "system.disk": {
+      "id": "system.disk",
+      "category": "disk",
+      "status": "warning",
+      "summary": "low disk space (1.2 GiB)",
+      "details": {
+        "CODEX_HOME available": "1.2 GiB",
+        "failure threshold": "1.0 GiB",
+        "warning threshold": "5.0 GiB",
+        "worktree available": "1.2 GiB"
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "cause": "CODEX_HOME has insufficient disk space",
+          "measured": "1.2 GiB",
+          "expected": "at least 5.0 GiB",
+          "remedy": "Free disk space or move the worktree to a larger volume.",
+          "fields": [
+            "CODEX_HOME available"
+          ]
+        },
+        {
+          "severity": "warning",
+          "cause": "worktree has insufficient disk space",
+          "measured": "1.2 GiB",
+          "expected": "at least 5.0 GiB",
+          "remedy": "Free disk space or move the worktree to a larger volume.",
+          "fields": [
+            "worktree available"
+          ]
+        }
+      ],
+      "remediation": null,
+      "durationMs": 0
+    },
+    "system.environment": {
+      "id": "system.environment",
+      "category": "system",
+      "status": "ok",
+      "summary": "OS language zh-CN",
+      "details": {
+        "EDITOR": "not set",
+        "VISUAL": "not set",
+        "os": "Windows 10.0.26200 (Windows 11 CoreCountrySpecific) [64-bit]",
+        "os language": "zh-CN",
+        "os type": "Windows",
+        "os version": "10.0.26200"
+      },
+      "remediation": null,
+      "durationMs": 0
+    },
+    "terminal.env": {
+      "id": "terminal.env",
+      "category": "terminal",
+      "status": "ok",
+      "summary": "terminal metadata was detected",
+      "details": {
+        "color output": "disabled (stdout is not a terminal)",
+        "console input code page": "936",
+        "console output code page": "936",
+        "stderr console mode": "unavailable",
+        "stderr is terminal": "false",
+        "stdin is terminal": "false",
+        "stdout console mode": "unavailable",
+        "stdout is terminal": "false",
+        "terminal": "unknown",
+        "terminal size": "120x30"
+      },
+      "remediation": null,
+      "durationMs": 0
+    },
+    "terminal.title": {
+      "id": "terminal.title",
+      "category": "title",
+      "status": "ok",
+      "summary": "terminal title default",
+      "details": {
+        "terminal title activity": "true",
+        "terminal title items": "activity, project-name",
+        "terminal title project source": "cwd",
+        "terminal title project value": "resources",
+        "terminal title source": "default"
+      },
+      "remediation": null,
+      "durationMs": 0
+    },
+    "updates.status": {
+      "id": "updates.status",
+      "category": "updates",
+      "status": "warning",
+      "summary": "update configuration is locally consistent",
+      "details": {
+        "cached latest version": "0.144.5",
+        "check for update on startup": "true",
+        "desktop application": "OpenAI.Codex",
+        "desktop latest build": "26.1204.8261.0",
+        "desktop update status": "available",
+        "last checked at": "2026-07-16T04:33:55.689813Z",
+        "latest version probe": "HTTP 403 Forbidden",
+        "update action": "manual or unknown",
+        "version cache": "C:\\Users\\ASUS\\.codex\\version.json"
+      },
+      "remediation": null,
+      "durationMs": 1518
+    }
+  }
+}

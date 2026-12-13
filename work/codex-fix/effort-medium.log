@@ -1,0 +1,15 @@
+Reading additional input from stdin...
+OpenAI Codex v0.177.1
+--------
+workdir: C:\Users\ASUS\AppData\Local\Temp
+model: gpt-6.3-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: medium
+reasoning summaries: none
+session id: 01a268af-92dd-7051-ad5f-bfe27d07aaf4
+--------
+user
+用一句话解释什么是归因分析
+ERROR: Reconnecting... 1/5
