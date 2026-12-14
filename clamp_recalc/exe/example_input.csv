@@ -1,0 +1,4 @@
+sample,site_elev_m,grid_elev_m,tgrid_01,tgrid_02,tgrid_03,tgrid_04,tgrid_05,tgrid_06,tgrid_07,tgrid_08,tgrid_09,tgrid_10,tgrid_11,tgrid_12,gamma_01,gamma_02,gamma_03,gamma_04,gamma_05,gamma_06,gamma_07,gamma_08,gamma_09,gamma_10,gamma_11,gamma_12
+core_demo,800,760,18.2,19.4,21.5,24.0,26.1,27.0,26.5,26.0,25.0,23.0,20.5,18.7,4.8,4.8,4.7,4.6,4.5,4.4,4.3,4.3,4.4,4.5,4.7,4.8
+high_demo,2800,2500,4.2,5.0,8.1,12.5,16.0,19.0,20.0,19.2,16.3,12.0,7.2,4.0,5.8,5.8,5.7,5.6,5.5,5.3,5.1,5.1,5.2,5.4,5.6,5.8
+
