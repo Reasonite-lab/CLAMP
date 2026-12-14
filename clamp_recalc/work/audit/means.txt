@@ -1,0 +1,12 @@
+﻿n 366
+MAT       pred_mean     13.589  s25_mean     13.586  diff   +0.003
+WMMT      pred_mean     21.966  s25_mean     21.974  diff   -0.008
+CMMT      pred_mean      4.907  s25_mean      4.891  diff   +0.015
+GROWSEAS  pred_mean      8.156  s25_mean      8.176  diff   -0.020
+GSP       pred_mean     97.473  s25_mean     97.998  diff   -0.526
+MMGSP     pred_mean     11.593  s25_mean     11.600  diff   -0.007
+Three_WET pred_mean     58.001  s25_mean     58.118  diff   -0.117
+Three_DRY pred_mean     13.373  s25_mean     13.319  diff   +0.054
+RH        pred_mean     67.792  s25_mean     68.612  diff   -0.820
+SH        pred_mean      8.324  s25_mean      8.270  diff   +0.054
+ENTHAL    pred_mean     31.938  s25_mean     31.916  diff   +0.022

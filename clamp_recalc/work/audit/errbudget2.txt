@@ -1,0 +1,77 @@
+﻿valid 366 of 378
+python.exe : C:\Users\ASUS\Documents\ChatGPT\clamp\clamp_recalc\work\audit\error_budget.py:62: RuntimeWarning: Mean of 
+empty slice
+所在位置 行:1 字符: 287
++ ... ependencies/python/python.exe'; & $py -u error_budget.py 2>&1 | Out-F ...
++                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\ASUS\D... of empty slice:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  rh = np.nanmean(100.0 * ev / np.maximum(es, 1e-6), axis=1)
+
+== current ==
+MAT       bias  +0.0030 rmse   0.3632 mae   0.2405 p90    0.556 max     2.128 <0.5  86.9% <1  98.4%
+WMMT      bias  -0.0081 rmse   0.3971 mae   0.2578 p90    0.577 max     2.348 <0.5  86.1% <1  97.3%
+CMMT      bias  +0.0154 rmse   0.3493 mae   0.2228 p90    0.535 max     2.379 <0.5  89.3% <1  98.6%
+GROWSEAS  bias  -0.0204 rmse   0.3449 mae   0.2301 p90    0.600 max     1.400 <0.5  83.3% <1  98.9%
+GSP       bias  -0.5259 rmse   6.2518 mae   2.9940 p90    8.014 max    57.800 <0.5  37.7% <1  48.6%
+MMGSP     bias  -0.0067 rmse   0.5105 mae   0.2589 p90    0.637 max     4.817 <0.5  83.9% <1  95.4%
+Three_WET bias  -0.1169 rmse   2.2966 mae   0.5152 p90    0.719 max    26.814 <0.5  87.4% <1  92.3%
+Three_DRY bias  +0.0538 rmse   0.8723 mae   0.1527 p90    0.163 max    11.325 <0.5  95.4% <1  97.8%
+RH        bias  -0.8199 rmse   3.4291 mae   1.3611 p90    2.258 max    29.118 <0.5  41.3% <1  66.1%
+SH        bias  +0.0535 rmse   0.2092 mae   0.1282 p90    0.282 max     1.262 <0.5  96.2% <1  99.2%
+ENTHAL    bias  +0.0221 rmse   0.0935 mae   0.0589 p90    0.135 max     0.502 <0.5  99.7% <1 100.0%
+
+== ERA-40 ==
+MAT       bias  +0.0003 rmse   0.7019 <0.5  86.9%
+WMMT      bias  -0.0339 rmse   0.9531 <0.5  77.3%
+CMMT      bias  -0.0064 rmse   0.9215 <0.5  79.8%
+GROWSEAS  bias  -0.0149 rmse   0.5739 <0.5  78.4%
+GSP       bias  -0.2398 rmse   7.9999 <0.5  35.8%
+MMGSP     bias  -0.0165 rmse   0.6615 <0.5  80.6%
+Three_WET bias  -0.1169 rmse   2.2966 <0.5  87.4%
+Three_DRY bias  +0.0538 rmse   0.8723 <0.5  95.4%
+RH        bias  -0.7395 rmse   4.3180 <0.5  37.7%
+SH        bias  +0.0519 rmse   0.2019 <0.5  96.2%
+ENTHAL    bias  +0.0211 rmse   0.0873 <0.5  99.5%
+ENTHAL[oracle S25 MAT+SH         ] bias +0.0018 rmse 0.0051 max 0.0120
+ENTHAL[our MAT + S25 SH          ] bias +0.0021 rmse 0.0378 max 0.2266
+ENTHAL[S25 MAT + our SH          ] bias +0.0218 rmse 0.0796 max 0.4758
+ENTHAL[our MAT + our SH (current)] bias +0.0221 rmse 0.0935 max 0.5019
+
+== E2 temperature-shift oracle ==
+MAT       RMSE  0.3632 ->  0.0000  (delta +0.3632)
+WMMT      RMSE  0.3971 ->  0.0741  (delta +0.3230)
+CMMT      RMSE  0.3493 ->  0.0828  (delta +0.2665)
+GROWSEAS  RMSE  0.3449 ->  0.3281  (delta +0.0168)
+GSP       RMSE  6.2518 ->  5.9235  (delta +0.3283)
+MMGSP     RMSE  0.5105 ->  0.5065  (delta +0.0040)
+Three_WET RMSE  2.2966 ->  2.2966  (delta +0.0000)
+Three_DRY RMSE  0.8723 ->  0.8723  (delta +0.0000)
+RH        RMSE  3.4291 ->  3.4113  (delta +0.0178)
+SH        RMSE  0.2092 ->  0.2092  (delta +0.0001)
+ENTHAL    RMSE  0.0935 ->  0.0796  (delta +0.0139)
+
+probe(0,0) vs era GSP: n 366 max|d| 1.6230420555984892e-05
+
+== E3 GSP probe (0,0) ==
+bilinear  all finite n=368 bias   -0.709 med   1.252 p90   9.344 RMSE  10.224 hit  19.8%
+bilinear  valid 366  n=366 bias   -0.240 med   1.238 p90   9.119 RMSE   8.000 hit  19.9%
+nearest   all finite n=375 bias   -0.861 med   1.751 p90   9.850 RMSE  10.641 hit   0.8%
+nearest   valid 366  n=366 bias   -0.102 med   1.660 p90   8.621 RMSE   8.134 hit   0.8%
+floor     all finite n=378 bias   -1.582 med   2.011 p90  11.232 RMSE  17.367 hit   0.0%
+floor     valid 366  n=366 bias   -0.826 med   1.935 p90  10.800 RMSE  16.182 hit   0.0%
+lon-fixed refit params [0.076142 0.224398 0.397145]
+
+== temperature strategy comparison ==
+ERA40_monthly            MAT   RMSE 0.7257 as-run gamma
+fixed_gamma              MAT   RMSE 0.3778 single global lapse
+fixed_gamma_plus_offset  MAT   RMSE 0.3703 
+ERA40_scale_plus_offset  MAT   RMSE 0.3855 
+joint_MAT_WMMT_CMMT      MAT   RMSE 0.3690 as-run current
+joint_WMMT               WMMT  RMSE 0.4030 
+joint_CMMT               CMMT  RMSE 0.3548 
+ERA40_lon_fixed          MAT   RMSE 0.6697 gamma interpolated with lon%360
+joint_lon_fixed_refit    MAT   RMSE 0.3695 refit b/a/c = [0.0761, 0.2244, 0.3971]
+
+saved Excel C:\Users\ASUS\Documents\ChatGPT\clamp\clamp_recalc\work\audit\..\..\outputs\clamp_hainan\S25����_Ԥ��vsʵ��.xlsx

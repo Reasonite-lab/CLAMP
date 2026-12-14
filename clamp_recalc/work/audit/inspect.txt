@@ -1,0 +1,71 @@
+﻿sheets: ['summary', 'summary_era40', 'per_station', 'per_station_era40', 'worst', 'hainan', 'E2_temp_shift', 'E3_gsp_probe', 'temperature_strategy', 'E1_enthalpy', 'method']
+  summary: 12 rows x 12 cols
+  summary_era40: 12 rows x 12 cols
+  per_station: 367 rows x 40 cols
+  per_station_era40: 367 rows x 27 cols
+  worst: 111 rows x 8 cols
+  hainan: 9 rows x 39 cols
+  E2_temp_shift: 12 rows x 6 cols
+  E3_gsp_probe: 7 rows x 9 cols
+  temperature_strategy: 10 rows x 6 cols
+  E1_enthalpy: 5 rows x 11 cols
+  method: 12 rows x 2 cols
+  per_station 0 ('idx', 'S25 ����', '��Ӧվ��', 'lat', 'lon', '���� m', 'valid', 'MAT Ԥ��')
+  per_station 1 (0, '12.5 km Munar', '12.5 km Munar, India', 10.15, 77.08, 1808, 1, 16.4491)
+  per_station 2 (1, 'Akagawa Spa, Honshu', 'Akagawa Spa, Honshu, Japan', 39.98, 140.75, 750, 1, 5.4231)
+
+extra finite-not-valid: [100, 135]
+   100 Guanica, Puerto Rico target 80.2 probe 0.0 diff -80.2
+   135 Ketchikan, Alaska target 92.8045 probe 0.0 diff -92.8045
+probe all RMSE 10.224102882199583 valid RMSE 7.999857192407934
+
+GSP worst:
+      57.800  Mt. Koghis, New Caledonia            pred   131.075 s25   188.875
+      36.413  Laittkynsiew                         pred   731.877 s25   768.290
+      26.133  Lake Mary NZ                         pred   213.646 s25   239.779
+      25.927  Otira Gorge 1 NZ                     pred   124.537 s25   150.464
+      25.408  Otira Gorge 2 NZ                     pred   119.312 s25   144.719
+      25.260  Tongariro 1 NZ                       pred    81.290 s25    56.030
+
+RH worst:
+      29.118  Tangnary River, Yakutia              pred    43.426 s25    72.544
+      26.239  Khatyryk-khomo, Yakutia              pred    44.491 s25    70.730
+      24.509  Napo, Guangxi                        pred    42.909 s25    67.418
+      21.347  Yakutsk Biological Base, Yakutia     pred    43.266 s25    64.613
+      20.420  Borogan Village, Yakutia             pred    51.778 s25    72.198
+      16.569  Viluisk, Yakutia                     pred    48.399 s25    64.968
+
+MAT worst:
+       2.127  Tongariro 1 NZ                       pred     8.768 s25     6.640
+       1.871  Bol'shoy Kanyon                      pred     6.840 s25     8.711
+       1.610  Mys Martian, Ukraine                 pred    10.716 s25    12.326
+       1.287  Sorata,BOL                           pred    15.055 s25    13.768
+       1.275  Gongshan, Yunnan                     pred    13.814 s25    15.090
+       1.046  Pingwu, Sichuan                      pred    11.831 s25    12.876
+
+SH worst:
+       1.262  Zawlnuyam, Mizoram                   pred    16.652 s25    15.391
+       1.224  Thekkady                             pred    16.625 s25    15.402
+       1.010  Mt. Koghis, New Caledonia            pred    13.950 s25    12.940
+       0.945  Hainan Island 3                      pred    14.838 s25    13.893
+       0.852  Bol'shoy Kanyon                      pred     4.728 s25     5.580
+       0.841  Mys Martian, Ukraine                 pred     5.497 s25     6.338
+
+ENTHAL worst:
+       0.502  Bol'shoy Kanyon                      pred    29.906 s25    30.408
+       0.488  Mt. Koghis, New Caledonia            pred    34.941 s25    34.453
+       0.475  Mys Martian, Ukraine                 pred    30.585 s25    31.061
+       0.448  Hainan Island 3                      pred    35.022 s25    34.574
+       0.370  Zawlnuyam, Mizoram                   pred    36.059 s25    35.689
+       0.367  Thekkady                             pred    36.167 s25    35.800
+
+Three_WET worst:
+      26.814  Laittkynsiew                         pred   472.655 s25   499.469
+      16.705  Otira Gorge 5 NZ                     pred   100.553 s25   117.258
+      13.480  Mt. Koghis, New Caledonia            pred    55.475 s25    68.955
+      13.360  Punakaiki A NZ                       pred    93.975 s25   107.335
+      11.768  Bol'shoy Kanyon                      pred    33.425 s25    21.657
+      10.117  Daintree NP                          pred   166.290 s25   156.174
+
+fixed gamma (K/km, equivalent) -1.6721300381443425
+dh stats m: [-223.08478  -77.6875   -15.9346     6.4772   134.78412]

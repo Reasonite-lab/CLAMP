@@ -1,0 +1,10 @@
+﻿model,variable,bias,rmse,n,note
+ERA40_monthly,MAT,-0.009512,0.725693,367,as-run gamma
+fixed_gamma,MAT,-0.072633,0.377797,367,single global lapse
+fixed_gamma_plus_offset,MAT,-0.0,0.370337,367,
+ERA40_scale_plus_offset,MAT,0.0,0.385493,367,
+joint_MAT_WMMT_CMMT,MAT,-0.000528,0.369028,367,as-run current
+joint_WMMT,WMMT,-0.011815,0.402995,367,
+joint_CMMT,CMMT,0.011993,0.354824,367,
+ERA40_lon_fixed,MAT,0.054151,0.669652,367,gamma interpolated with lon%360
+joint_lon_fixed_refit,MAT,-4.9e-05,0.369525,367,"refit b/a/c = [0.0761, 0.2244, 0.3971]"
